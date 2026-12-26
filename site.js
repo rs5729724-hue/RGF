@@ -1,10 +1,10 @@
 /* ===== RGF site config — fill these in ===== */
 const CFG={
- WEBHOOK_URL:"YOUR_WEBHOOK_URL",      // Slack/Discord/Make/Zapier/Apps Script endpoint for visitor alerts
- FORM_ENDPOINT:"YOUR_FORM_ENDPOINT",  // e.g. Formspree/Web3Forms URL; until set, forms open a pre-filled email
- FORM_EMAIL:"manoj@royalguardforce.com",
- GA4_ID:"G-XXXXXXXXXX",
- CLARITY_ID:"YOUR_CLARITY_ID"
+ WEBHOOK_URL:"https://script.google.com/macros/s/AKfycbx7CycaCCefZT0HMoIJbV1GpJ0ExpHkWC3L-F3JD-tO-HiZxJkg_GDT666NJmS3JMBI/exec",      // Slack/Discord/Make/Zapier/Apps Script endpoint for visitor alerts
+ FORM_ENDPOINT:"https://formspree.io/f/myejlpjw",  // e.g. Formspree/Web3Forms URL; until set, forms open a pre-filled email
+ FORM_EMAIL:"hr@royalguardforce.com",
+ GA4_ID:"G-2HE36RBMSV",
+ CLARITY_ID:"zz0pepg055"
 };
 const ph=v=>!v||/^(YOUR_|G-X)/.test(v);
 (function analytics(){
