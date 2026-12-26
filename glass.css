@@ -1,0 +1,42 @@
+/* RGF iOS glass layer — load AFTER styles.css. Nothing in styles.css is removed. */
+:root{--g-bg:rgba(255,255,255,.62);--g-bd:rgba(255,255,255,.7);--g-sh:0 8px 32px rgba(20,40,63,.10);--r:20px}
+body{background:radial-gradient(900px 500px at 8% -5%,#cfe0f5 0,transparent 60%),radial-gradient(800px 500px at 95% 30%,#dbe6f4 0,transparent 60%),#eef3f9;background-attachment:fixed}
+.section{background:transparent}.section.soft{background:rgba(255,255,255,.35)}
+header{background:var(--g-bg);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);border-bottom:1px solid var(--g-bd);box-shadow:var(--g-sh)}
+.card,.contact-card,.stat,.job,.faq details,.form-card,.side-card{background:var(--g-bg);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--g-bd);border-radius:var(--r);box-shadow:var(--g-sh),inset 0 1px 0 rgba(255,255,255,.8)}
+.section.blue .stat{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
+.pill,.eyebrow-chip{background:var(--g-bg);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid var(--g-bd)}
+.photo{border-radius:22px;border:1px solid var(--g-bd)}
+.btn{border-radius:14px;box-shadow:0 6px 18px rgba(40,85,138,.25)}
+.btn.outline{background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.55)}
+.btn.glass{background:var(--g-bg);color:var(--navy)!important;border:1px solid var(--g-bd);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+nav a.nav-cta{background:var(--blue);color:#fff;padding:8px 16px;border-radius:999px}
+nav a.nav-cta:hover{background:#1c416d;color:#fff}
+.whatsapp{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:rgba(31,158,90,.9);border:1px solid rgba(255,255,255,.4)}
+.hero{min-height:600px}.hero-inner{max-width:820px}
+.hero .sub-ctas{margin-top:18px;font-size:.92rem;color:#d8e7f7}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px;padding:0;list-style:none}
+.hero-points li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:650}
+.cta-split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.cta-split .card h3{font-size:1.3rem}
+.faq{max-width:820px;margin:26px auto 0}.faq details{margin:0 0 12px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--blue);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}.faq details p{color:var(--muted);padding-bottom:18px;margin:0}
+/* forms & jobs */
+.form-card{padding:30px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form-grid .full{grid-column:1/-1}
+label{display:block;font-size:.85rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);padding:12px 14px;border-radius:12px;border:1px solid rgba(40,85,138,.2);background:rgba(255,255,255,.75)}
+input:focus,select:focus,textarea:focus,summary:focus-visible,.chip:focus-visible{outline:3px solid #1558aa55;border-color:var(--blue)}
+textarea{min-height:110px;resize:vertical}.hint{font-size:.8rem;color:var(--muted);margin-top:4px}
+.form-status{margin-top:14px;font-weight:700}.form-status.ok{color:#1b7a46}.form-status.err{color:#a3202f}
+.layout-2{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;align-items:start}.side-card{padding:26px;margin-bottom:18px}
+.side-card a{color:var(--blue);font-weight:700}.side-card p{margin-bottom:10px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 24px}
+.chip{border:1px solid var(--g-bd);background:var(--g-bg);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);padding:8px 16px;border-radius:999px;font:inherit;font-weight:700;font-size:.85rem;color:var(--blue);cursor:pointer}
+.chip.on{background:var(--blue);color:#fff}.filters select{width:auto}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.job{padding:24px}.job h3{margin-bottom:6px}
+.job .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}.job .tag{font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(40,85,138,.1);color:var(--blue)}
+.job p{color:var(--muted)}.job[hidden]{display:none}.empty{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:800px){.cta-split,.layout-2,.jobs,.form-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header,.card,.contact-card,.stat,.job,.faq details,.form-card,.side-card{background:rgba(255,255,255,.96)}}
