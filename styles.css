@@ -10,7 +10,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
     height: 112px;
     display: block;
     flex-shrink: 0;
-    background: url("assets/logo.png") center / contain no-repeat;
+    background: url("logo.png") center / contain no-repeat;
     border-radius: 0;
     color: transparent;
     font-size: 0;
