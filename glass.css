@@ -154,5 +154,40 @@ a[href="#clients"] {
   align-items: center;
   gap: 10px;
 }
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
 
+.hero-points li {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  min-height: 0;
+  line-height: 1.2;
+  padding: 6px 14px;
+  margin: 0;
+}
+
+/* 3rd pill ("Know our clients") slightly bigger */
+.hero-points li:nth-child(3) {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.hero-points li:nth-child(3) a {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  line-height: 1.2;
+  color: inherit;
+  text-decoration: none;
+}
 
