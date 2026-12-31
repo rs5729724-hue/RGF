@@ -144,13 +144,4 @@ a[href="#clients"] {
   color: inherit;
   cursor: pointer;
 }
-/* Fix stretched pills, center text, and align the row */
-.hero-badges,
-.badges,
-.chips,
-.hero .pills {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
+
