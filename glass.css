@@ -115,4 +115,18 @@ textarea{min-height:110px;resize:vertical}.hint{font-size:.8rem;color:var(--mute
 .whatsapp {
   position: fixed;
 }
+html {
+  scroll-behavior: smooth;
+}
 
+/* Keeps the sticky header from covering the "Our Clients" title */
+#clients {
+  scroll-margin-top: 90px;
+}
+
+/* Keeps the new <a> pill looking like the others without an underline */
+a[href="#clients"] {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
