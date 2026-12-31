@@ -181,3 +181,37 @@ a[href="#clients"] {
   text-decoration: none;
   cursor: pointer;
 }
+/* Keep all hero pills aligned vertically instead of stretching */
+.hero-points {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center !important;
+  gap: 10px;
+}
+
+.hero-points li {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: auto !important;
+  line-height: 1.2 !important;
+  padding: 6px 14px !important;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+/* Make the 3rd item ("Know our clients") slightly bigger as a button */
+.hero-points li:has(a[href="#clients"]) {
+  padding: 10px 20px !important;
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+}
+
+.hero-points a[href="#clients"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: inherit;
+  padding: 0 !important;
+}
