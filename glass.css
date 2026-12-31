@@ -15,7 +15,7 @@ nav a.nav-cta:hover{background:#1c416d;color:#fff}
 .whatsapp{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:rgba(31,158,90,.9);border:1px solid rgba(255,255,255,.4)}
 .hero{min-height:600px}.hero-inner{max-width:820px}
 .hero .sub-ctas{margin-top:18px;font-size:.92rem;color:#d8e7f7}
-.hero-points{display:wrap;gap:10px;margin:22px 0 6px;padding:0;list-style:none}
+.hero-points{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:22px 0 6px;padding:0;list-style:none}
 .hero-points li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:650}
 .cta-split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.cta-split .card h3{font-size:1.3rem}
 .faq{max-width:820px;margin:26px auto 0}.faq details{margin:0 0 12px;padding:0 22px}
