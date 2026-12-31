@@ -40,3 +40,16 @@ textarea{min-height:110px;resize:vertical}.hint{font-size:.8rem;color:var(--mute
 @media(max-width:800px){.cta-split,.layout-2,.jobs,.form-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header,.card,.contact-card,.stat,.job,.faq details,.form-card,.side-card{background:rgba(255,255,255,.96)}}
+/* ===== Leadership & Clients (scoped additions) ===== */
+#leadership,#clients{scroll-margin-top:96px}
+.leadership-grid{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px;align-items:center}
+.founder-photo img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:top center;border-radius:22px;border:1px solid rgba(255,255,255,.7);box-shadow:0 14px 36px rgba(16,36,59,.16)}
+.founder-card{padding:32px}
+.founder-name{font-size:1.5rem;margin:0 0 4px}
+.founder-role{color:var(--blue);font-weight:700;font-size:.9rem;letter-spacing:.04em;margin-bottom:16px}
+.client-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:26px}
+.client-card{display:flex;align-items:center;justify-content:center;min-height:96px;padding:16px;text-align:center;font-weight:700;color:var(--navy);background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:18px;box-shadow:0 8px 32px rgba(20,40,63,.10)}
+.client-card img{max-height:56px;width:auto;max-width:100%;object-fit:contain}
+@media(max-width:1000px){.client-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.leadership-grid{grid-template-columns:1fr;gap:24px}.founder-photo{max-width:320px;margin:0 auto}.founder-card{padding:24px}}
+@media(max-width:560px){.client-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.client-card{min-height:84px}}
