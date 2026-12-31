@@ -144,3 +144,40 @@ a[href="#clients"] {
   color: inherit;
   cursor: pointer;
 }
+/* Fix stretched pills, center text, and align the row */
+.hero-badges,
+.badges,
+.chips,
+.hero .pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Slimmer pills with centered text (matches whatever class your pills use) */
+.hero span,
+.hero a[href="#clients"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: auto !important;
+  min-height: 0 !important;
+  line-height: 1.2 !important;
+  vertical-align: middle;
+}
+
+/* Keep the two info pills compact */
+.hero span {
+  padding: 8px 14px !important;
+  font-size: 0.88rem !important;
+}
+
+/* Make "Know our clients" slightly bigger so it reads like a button */
+.hero a[href="#clients"] {
+  padding: 11px 22px !important;
+  font-size: 0.96rem !important;
+  font-weight: 700 !important;
+  text-decoration: none;
+  cursor: pointer;
+}
